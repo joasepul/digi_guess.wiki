@@ -7,3 +7,6 @@ To modify these files, you will need to have node.js installed for package manag
 Navigate to the flask/static directory and run
 `npm install`
 to install the necessary front end dependencies.
+
+To build the bundle.js file run
+`npm run build`
